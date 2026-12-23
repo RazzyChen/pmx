@@ -1498,7 +1498,7 @@ def _add_extra_DNA_RNA_impropers(topol, rlist, func_type, stateA, stateB):
 # Classes
 # =======
 class AbsRestraints:
-    '''Identifies a set of restraints as defined by Boresch between the
+    r'''Identifies a set of restraints as defined by Boresch between the
     protein/host and ligand/guest molecule. [5]_ ::
 
                 (Pro)  p3 -- p2          l2   (Lig)

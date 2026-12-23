@@ -209,7 +209,7 @@ class XDRFile:
               self.xdr=cdll.LoadLibrary(p)
         except OSError:
               #extension .so files have suffixes in their names since Python 3.5
-              from distutils.sysconfig import get_config_var
+              from sysconfig import get_config_var
               suf = get_config_var('EXT_SUFFIX')
               try:
                   p = os.path.join(os.path.dirname(__file__),"_xdrio%s"%suf)

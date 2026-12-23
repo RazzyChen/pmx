@@ -2,12 +2,13 @@
 biomolecular structure handling.
 
 For installation type the command::
-  python setup.py install
-or
   pip install .
 """
 
 from setuptools import setup, Extension
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import versioneer
 
 
@@ -61,8 +62,6 @@ setup(name='pmx',
       include_package_data=True,
       zip_safe=False,
       ext_modules=extensions,
-      setup_requires=["setuptools~=46.0.0"],
-      tests_require=['pytest'],
       install_requires=['numpy', 'scipy', 'matplotlib', 'future'],
       python_requires=">=3.6",
       entry_points={'console_scripts': ['pmx = pmx.scripts.cli:entry_point']},
